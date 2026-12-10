@@ -1,6 +1,8 @@
 # 💫 About Me:
-🔍 Software Tester who enjoys breaking things so users don’t have to.<br>🧪 Focused on quality assurance, bug detection, and improving product reliability.<br>📋 Detail-oriented with a mindset for continuous learning and improvement.<br>🤝 Happy to collaborate with developers and product teams.
-
+🛠️ Builder & Software Tester who enjoys both writing applications and breaking them for better quality.<br>
+🧪 Focused on full-stack development, automated testing, and improving overall product reliability.<br>
+📋 Detail-oriented problem solver with a mindset for continuous learning and improvement.<br>
+🤝 Excited to collaborate across engineering, QA, and product teams.<br>
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pragati-nangare-b00033239/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pragatin123@gmail.com) 
